@@ -1,0 +1,7 @@
+# secrets — never commit credentials
+kaggle.json
+*.key
+.env
+# bulky local run outputs are archived to Google Drive; summaries/charts/csv stay in git
+pipeline/runs/*/texts/
+__pycache__/
