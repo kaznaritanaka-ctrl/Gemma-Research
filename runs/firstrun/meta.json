@@ -1,0 +1,25 @@
+{
+  "model": "google/cellgemma-e4b",
+  "gpu": "NVIDIA L4",
+  "runs": [
+    {
+      "id": "panobinostat_0.5uM_tahoe",
+      "dataset": "tahoe",
+      "seconds": 411.1,
+      "n_genes": 19720
+    },
+    {
+      "id": "myc_knockdown_k562",
+      "dataset": "k562",
+      "seconds": 93.9,
+      "n_genes": 18238
+    },
+    {
+      "id": "dexamethasone_1uM_tahoe",
+      "dataset": "tahoe",
+      "seconds": 172.9,
+      "n_genes": 19720
+    }
+  ],
+  "total_seconds": 680.8
+}
