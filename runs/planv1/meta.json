@@ -1,0 +1,223 @@
+{
+ "model": "google/cellgemma-e4b",
+ "gpu": "NVIDIA L4",
+ "runs": [
+  {
+   "id": "A1_imatinib_k562_c62_r1",
+   "dataset": "k562",
+   "seconds": 78.8,
+   "n_genes": 18238
+  },
+  {
+   "id": "A1_imatinib_k562_c62_r2",
+   "dataset": "k562",
+   "seconds": 198.3,
+   "n_genes": 18238
+  },
+  {
+   "id": "A2_dmso_k562_c62_r1",
+   "dataset": "k562",
+   "seconds": 406.3,
+   "n_genes": 18238
+  },
+  {
+   "id": "A3_erlotinib_k562_c62_r1",
+   "dataset": "k562",
+   "seconds": 53.5,
+   "n_genes": 18238
+  },
+  {
+   "id": "A1_imatinib_k562_c84_r1",
+   "dataset": "k562",
+   "seconds": 351.6,
+   "n_genes": 18238
+  },
+  {
+   "id": "A1_imatinib_k562_c84_r2",
+   "dataset": "k562",
+   "seconds": 358.7,
+   "n_genes": 18238
+  },
+  {
+   "id": "A2_dmso_k562_c84_r1",
+   "dataset": "k562",
+   "seconds": 408.5,
+   "n_genes": 18238
+  },
+  {
+   "id": "A3_erlotinib_k562_c84_r1",
+   "dataset": "k562",
+   "seconds": 408.0,
+   "n_genes": 18238
+  },
+  {
+   "id": "A1_imatinib_k562_c10_r1",
+   "dataset": "k562",
+   "seconds": 407.8,
+   "n_genes": 18238
+  },
+  {
+   "id": "A1_imatinib_k562_c10_r2",
+   "dataset": "k562",
+   "seconds": 405.4,
+   "n_genes": 18238
+  },
+  {
+   "id": "A2_dmso_k562_c10_r1",
+   "dataset": "k562",
+   "seconds": 406.0,
+   "n_genes": 18238
+  },
+  {
+   "id": "A3_erlotinib_k562_c10_r1",
+   "dataset": "k562",
+   "seconds": 405.4,
+   "n_genes": 18238
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c61_r1",
+   "dataset": "tahoe",
+   "seconds": 408.3,
+   "n_genes": 19720
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c61_r2",
+   "dataset": "tahoe",
+   "seconds": 399.3,
+   "n_genes": 19720
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c27_r1",
+   "dataset": "tahoe",
+   "seconds": 401.2,
+   "n_genes": 19720
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c27_r2",
+   "dataset": "tahoe",
+   "seconds": 399.0,
+   "n_genes": 19720
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c43_r1",
+   "dataset": "tahoe",
+   "seconds": 402.6,
+   "n_genes": 19720
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c43_r2",
+   "dataset": "tahoe",
+   "seconds": 402.3,
+   "n_genes": 19720
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c61_r1",
+   "dataset": "tahoe",
+   "seconds": 92.7,
+   "n_genes": 19720
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c61_r2",
+   "dataset": "tahoe",
+   "seconds": 87.3,
+   "n_genes": 19720
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c27_r1",
+   "dataset": "tahoe",
+   "seconds": 105.8,
+   "n_genes": 19720
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c27_r2",
+   "dataset": "tahoe",
+   "seconds": 64.5,
+   "n_genes": 19720
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c43_r1",
+   "dataset": "tahoe",
+   "seconds": 80.7,
+   "n_genes": 19720
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c43_r2",
+   "dataset": "tahoe",
+   "seconds": 78.7,
+   "n_genes": 19720
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c61_r1",
+   "dataset": "tahoe",
+   "seconds": 178.4,
+   "n_genes": 19720
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c61_r2",
+   "dataset": "tahoe",
+   "seconds": 403.9,
+   "n_genes": 19720
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c27_r1",
+   "dataset": "tahoe",
+   "seconds": 114.9,
+   "n_genes": 19720
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c27_r2",
+   "dataset": "tahoe",
+   "seconds": 404.4,
+   "n_genes": 19720
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c43_r1",
+   "dataset": "tahoe",
+   "seconds": 197.3,
+   "n_genes": 19720
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c43_r2",
+   "dataset": "tahoe",
+   "seconds": 405.3,
+   "n_genes": 19720
+  },
+  {
+   "id": "B4_imatinib_tahoe_c61_r1",
+   "dataset": "tahoe",
+   "seconds": 406.3,
+   "n_genes": 19720
+  },
+  {
+   "id": "B5_dmso_tahoe_c61_r1",
+   "dataset": "tahoe",
+   "seconds": 120.2,
+   "n_genes": 19720
+  },
+  {
+   "id": "B4_imatinib_tahoe_c27_r1",
+   "dataset": "tahoe",
+   "seconds": 405.9,
+   "n_genes": 19720
+  },
+  {
+   "id": "B5_dmso_tahoe_c27_r1",
+   "dataset": "tahoe",
+   "seconds": 106.0,
+   "n_genes": 19720
+  },
+  {
+   "id": "B4_imatinib_tahoe_c43_r1",
+   "dataset": "tahoe",
+   "seconds": 168.8,
+   "n_genes": 19720
+  },
+  {
+   "id": "B5_dmso_tahoe_c43_r1",
+   "dataset": "tahoe",
+   "seconds": 150.5,
+   "n_genes": 19720
+  }
+ ],
+ "total_seconds": 9900.8
+}

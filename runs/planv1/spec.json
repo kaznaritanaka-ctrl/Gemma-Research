@@ -1,0 +1,330 @@
+{
+ "experiment": "plan-v1-controls",
+ "notes": "Positive/negative control validation per experiment-plan-v1 (2026-12-03). DMSO concentration nominal (vehicle arm).",
+ "perturbations": [
+  {
+   "id": "A1_imatinib_k562_c62_r1",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 62
+  },
+  {
+   "id": "A1_imatinib_k562_c62_r2",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 62
+  },
+  {
+   "id": "A2_dmso_k562_c62_r1",
+   "type": "drug",
+   "name": "Dimethyl sulfoxide",
+   "smiles": "CS(C)=O",
+   "concentration_uM": 10000,
+   "dataset": "k562",
+   "cell_idx": 62
+  },
+  {
+   "id": "A3_erlotinib_k562_c62_r1",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 62
+  },
+  {
+   "id": "A1_imatinib_k562_c84_r1",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 84
+  },
+  {
+   "id": "A1_imatinib_k562_c84_r2",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 84
+  },
+  {
+   "id": "A2_dmso_k562_c84_r1",
+   "type": "drug",
+   "name": "Dimethyl sulfoxide",
+   "smiles": "CS(C)=O",
+   "concentration_uM": 10000,
+   "dataset": "k562",
+   "cell_idx": 84
+  },
+  {
+   "id": "A3_erlotinib_k562_c84_r1",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 84
+  },
+  {
+   "id": "A1_imatinib_k562_c10_r1",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 10
+  },
+  {
+   "id": "A1_imatinib_k562_c10_r2",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 10
+  },
+  {
+   "id": "A2_dmso_k562_c10_r1",
+   "type": "drug",
+   "name": "Dimethyl sulfoxide",
+   "smiles": "CS(C)=O",
+   "concentration_uM": 10000,
+   "dataset": "k562",
+   "cell_idx": 10
+  },
+  {
+   "id": "A3_erlotinib_k562_c10_r1",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "k562",
+   "cell_idx": 10
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c61_r1",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 61
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c61_r2",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 61
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c61_r1",
+   "type": "drug",
+   "name": "Lapatinib",
+   "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 61
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c61_r2",
+   "type": "drug",
+   "name": "Lapatinib",
+   "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 61
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c61_r1",
+   "type": "drug",
+   "name": "Doxorubicin",
+   "smiles": "C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O",
+   "concentration_uM": 0.5,
+   "dataset": "tahoe",
+   "cell_idx": 61
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c61_r2",
+   "type": "drug",
+   "name": "Doxorubicin",
+   "smiles": "C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O",
+   "concentration_uM": 0.5,
+   "dataset": "tahoe",
+   "cell_idx": 61
+  },
+  {
+   "id": "B4_imatinib_tahoe_c61_r1",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 61
+  },
+  {
+   "id": "B5_dmso_tahoe_c61_r1",
+   "type": "drug",
+   "name": "Dimethyl sulfoxide",
+   "smiles": "CS(C)=O",
+   "concentration_uM": 10000,
+   "dataset": "tahoe",
+   "cell_idx": 61
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c27_r1",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 27
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c27_r2",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 27
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c27_r1",
+   "type": "drug",
+   "name": "Lapatinib",
+   "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 27
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c27_r2",
+   "type": "drug",
+   "name": "Lapatinib",
+   "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 27
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c27_r1",
+   "type": "drug",
+   "name": "Doxorubicin",
+   "smiles": "C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O",
+   "concentration_uM": 0.5,
+   "dataset": "tahoe",
+   "cell_idx": 27
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c27_r2",
+   "type": "drug",
+   "name": "Doxorubicin",
+   "smiles": "C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O",
+   "concentration_uM": 0.5,
+   "dataset": "tahoe",
+   "cell_idx": 27
+  },
+  {
+   "id": "B4_imatinib_tahoe_c27_r1",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 27
+  },
+  {
+   "id": "B5_dmso_tahoe_c27_r1",
+   "type": "drug",
+   "name": "Dimethyl sulfoxide",
+   "smiles": "CS(C)=O",
+   "concentration_uM": 10000,
+   "dataset": "tahoe",
+   "cell_idx": 27
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c43_r1",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 43
+  },
+  {
+   "id": "B1_erlotinib_tahoe_c43_r2",
+   "type": "drug",
+   "name": "Erlotinib",
+   "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 43
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c43_r1",
+   "type": "drug",
+   "name": "Lapatinib",
+   "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 43
+  },
+  {
+   "id": "B2_lapatinib_tahoe_c43_r2",
+   "type": "drug",
+   "name": "Lapatinib",
+   "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 43
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c43_r1",
+   "type": "drug",
+   "name": "Doxorubicin",
+   "smiles": "C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O",
+   "concentration_uM": 0.5,
+   "dataset": "tahoe",
+   "cell_idx": 43
+  },
+  {
+   "id": "B3_doxorubicin_tahoe_c43_r2",
+   "type": "drug",
+   "name": "Doxorubicin",
+   "smiles": "C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O",
+   "concentration_uM": 0.5,
+   "dataset": "tahoe",
+   "cell_idx": 43
+  },
+  {
+   "id": "B4_imatinib_tahoe_c43_r1",
+   "type": "drug",
+   "name": "Imatinib",
+   "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+   "concentration_uM": 1,
+   "dataset": "tahoe",
+   "cell_idx": 43
+  },
+  {
+   "id": "B5_dmso_tahoe_c43_r1",
+   "type": "drug",
+   "name": "Dimethyl sulfoxide",
+   "smiles": "CS(C)=O",
+   "concentration_uM": 10000,
+   "dataset": "tahoe",
+   "cell_idx": 43
+  }
+ ]
+}
