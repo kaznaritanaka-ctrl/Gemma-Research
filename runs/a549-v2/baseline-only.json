@@ -1,0 +1,30 @@
+[
+  {
+    "condition": "trametinib_0p1uM",
+    "cell": 0,
+    "genes": 10599,
+    "baseline_spearman": 0.03707682029663815,
+    "baseline_top50_direction": 10
+  },
+  {
+    "condition": "vorinostat_1uM",
+    "cell": 0,
+    "genes": 13040,
+    "baseline_spearman": 0.11996002421571013,
+    "baseline_top50_direction": 32
+  },
+  {
+    "condition": "trametinib_0p1uM",
+    "cell": 1,
+    "genes": 10599,
+    "baseline_spearman": 0.043273686614717484,
+    "baseline_top50_direction": 11
+  },
+  {
+    "condition": "vorinostat_1uM",
+    "cell": 1,
+    "genes": 13040,
+    "baseline_spearman": 0.12699048457696793,
+    "baseline_top50_direction": 32
+  }
+]
