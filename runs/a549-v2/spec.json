@@ -1,0 +1,99 @@
+{
+  "scope": "retrospective cross-assay known-response concordance, not a holdout benchmark",
+  "cell_line": "A549",
+  "predictions": "official Tahoe A549 control profiles 0 and 1; Tahoe decoder; fixed seeds",
+  "conditions": {
+    "vorinostat_1uM": {
+      "series": "GSE139944 / sci-Plex 2",
+      "time_h": 24,
+      "observed": "mean well-level CPM contrast, log2 ratio with +1",
+      "vehicle_wells": [
+        "AE08",
+        "AF04",
+        "AF12",
+        "BE08",
+        "BF04",
+        "BF12"
+      ],
+      "drug_wells": [
+        "AE05",
+        "AF01",
+        "AF09",
+        "BE05",
+        "BF01",
+        "BF09"
+      ]
+    },
+    "trametinib_0p1uM": {
+      "series": "GSE197555",
+      "time_h": 24,
+      "observed": "mean 3 bulk RNA-seq FPKM replicates per arm, log2 ratio with +0.1",
+      "vehicle": [
+        "GSM5920523",
+        "GSM5920524",
+        "GSM5920525"
+      ],
+      "treated": [
+        "GSM5920526",
+        "GSM5920527",
+        "GSM5920528"
+      ]
+    }
+  },
+  "batches": [
+    {
+      "id": "vorinostat_1uM_cell0",
+      "condition": "vorinostat_1uM",
+      "name": "Vorinostat",
+      "concentration_uM": 1.0,
+      "smiles": "C1=CC=C(C=C1)NC(=O)CCCCCCC(=O)NO",
+      "pubchem_cid": 5311,
+      "dataset": "tahoe",
+      "cell_idx": 0,
+      "cell_id": "95_006_105-lib_1873",
+      "seed": 20261203,
+      "max_new_tokens": 8192
+    },
+    {
+      "id": "vorinostat_1uM_cell1",
+      "condition": "vorinostat_1uM",
+      "name": "Vorinostat",
+      "concentration_uM": 1.0,
+      "smiles": "C1=CC=C(C=C1)NC(=O)CCCCCCC(=O)NO",
+      "pubchem_cid": 5311,
+      "dataset": "tahoe",
+      "cell_idx": 1,
+      "cell_id": "96_177_108-lib_1873",
+      "seed": 20261204,
+      "max_new_tokens": 8192
+    },
+    {
+      "id": "trametinib_0p1uM_cell0",
+      "condition": "trametinib_0p1uM",
+      "name": "Trametinib",
+      "concentration_uM": 0.1,
+      "smiles": "CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5",
+      "pubchem_cid": 11707110,
+      "dataset": "tahoe",
+      "cell_idx": 0,
+      "cell_id": "95_006_105-lib_1873",
+      "seed": 20261203,
+      "max_new_tokens": 8192
+    },
+    {
+      "id": "trametinib_0p1uM_cell1",
+      "condition": "trametinib_0p1uM",
+      "name": "Trametinib",
+      "concentration_uM": 0.1,
+      "smiles": "CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5",
+      "pubchem_cid": 11707110,
+      "dataset": "tahoe",
+      "cell_idx": 1,
+      "cell_id": "96_177_108-lib_1873",
+      "seed": 20261204,
+      "max_new_tokens": 8192
+    }
+  ],
+  "scoring": "Spearman across expressed overlapping genes; direction agreement among top 50 measured genes, versus mean shift baseline",
+  "scoring_filter": "vehicle_mean >=1 in its observed units; do not read scores as magnitude agreement"
+}
